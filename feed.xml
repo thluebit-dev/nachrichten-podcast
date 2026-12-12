@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Guten Morgen, Münsterland</title>
+    <link>https://thluebit-dev.github.io/nachrichten-podcast/</link>
+    <atom:link href="https://thluebit-dev.github.io/nachrichten-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Täglich ca. 11 Minuten: Schöppingen, Nachbarorte, Kreis Borken, NRW, Deutschland, Europa, Welt und das Wetter</description>
+    <language>de-de</language>
+    <itunes:author>Privater Nachrichten-Podcast</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <itunes:category text="News"/>
+    <item>
+      <title>Nachrichten vom Samstag, 12. Dezember 2026</title>
+      <description>Schöppingen: Radmarkierung Ochtruper Straße, Baugebiet mit rund 40 Grundstücken; Deutschland: Klingbeil tritt nicht mehr an, Demos gegen AfD-Regierung in Sachsen-Anhalt; Ukraine: Feuerpausen, Tote in Saporischschja</description>
+      <enclosure url="https://thluebit-dev.github.io/nachrichten-podcast/folgen/2026-12-12.mp3" length="4390128" type="audio/mpeg"/>
+      <guid isPermaLink="false">nachrichten-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 05:17:55 GMT</pubDate>
+      <itunes:duration>12:12</itunes:duration>
+    </item>
+    <item>
+      <title>Nachrichten vom Freitag, 11. Dezember 2026</title>
+      <description>Schöppingen: Müllgebühren und Steuern steigen, Heek: höhere Grundsteuer, NRW: Landtag gegen AfD-Blockaden, Israel: Machtwechsel zu Eisenkot</description>
+      <enclosure url="https://thluebit-dev.github.io/nachrichten-podcast/folgen/2026-12-11.mp3" length="4460688" type="audio/mpeg"/>
+      <guid isPermaLink="false">nachrichten-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 05:17:34 GMT</pubDate>
+      <itunes:duration>12:23</itunes:duration>
+    </item>
+    <item>
+      <title>Nachrichten vom Donnerstag, 10. Dezember 2026</title>
+      <description>Schöppingen: höhere Hebesätze, Legden: Abriss Villa Rossmöller, NRW: Lehrerstellen, Deutschland: Siegmund, Organspende</description>
+      <enclosure url="https://thluebit-dev.github.io/nachrichten-podcast/folgen/2026-12-10.mp3" length="4583088" type="audio/mpeg"/>
+      <guid isPermaLink="false">nachrichten-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 05:17:39 GMT</pubDate>
+      <itunes:duration>12:44</itunes:duration>
+    </item>
+    <item>
+      <title>Nachrichten vom Mittwoch, 9. Dezember 2026</title>
+      <description>Schöppingen: Klimaschutz-Stelle gesichert, Schützenvereine planen gemeinsame Feste; Sachsen-Anhalt: AfD-Ministerpräsident Siegmund gewählt; Israel: Vertrauensabstimmung droht Netanjahu; Wetter: Sturmböen morgen</description>
+      <enclosure url="https://thluebit-dev.github.io/nachrichten-podcast/folgen/2026-12-09.mp3" length="4330656" type="audio/mpeg"/>
+      <guid isPermaLink="false">nachrichten-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 05:17:33 GMT</pubDate>
+      <itunes:duration>12:02</itunes:duration>
+    </item>
+    <item>
+      <title>Nachrichten vom Dienstag, 8. Dezember 2026</title>
+      <description>Schöppingen: Schulbau-Vergabe vom Kreis gerügt, Heek: höhere OGS-Beiträge, Kreis Borken: tödlicher Brand in Stadtlohn, Sachsen-Anhalt: Ministerpräsidentenwahl</description>
+      <enclosure url="https://thluebit-dev.github.io/nachrichten-podcast/folgen/2026-12-08.mp3" length="4203216" type="audio/mpeg"/>
+      <guid isPermaLink="false">nachrichten-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 05:17:41 GMT</pubDate>
+      <itunes:duration>11:41</itunes:duration>
+    </item>
+    <item>
+      <title>Nachrichten vom Montag, 7. Dezember 2026</title>
+      <description>Schöppingen: Autobrand und Lego-Porträt, Nienborg: LKA-Gutachten, Sachsen-Anhalt: Wahl am Dienstag, Welt: US-Jet von eigenen Kräften abgeschossen</description>
+      <enclosure url="https://thluebit-dev.github.io/nachrichten-podcast/folgen/2026-12-07.mp3" length="4137408" type="audio/mpeg"/>
+      <guid isPermaLink="false">nachrichten-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 05:17:52 GMT</pubDate>
+      <itunes:duration>11:30</itunes:duration>
+    </item>
+    <item>
+      <title>Nachrichten vom Sonntag, 6. Dezember 2026</title>
+      <description>Schöppingen: neue Rettungswache und Nikolausempfang, Heek: Doppelstock-Lkw, NRW: BSW-Landeschef Rabieh tritt aus, Grünen-Spitze wiedergewählt</description>
+      <enclosure url="https://thluebit-dev.github.io/nachrichten-podcast/folgen/2026-12-06.mp3" length="4094352" type="audio/mpeg"/>
+      <guid isPermaLink="false">nachrichten-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 05:17:52 GMT</pubDate>
+      <itunes:duration>11:22</itunes:duration>
+    </item>
+    <item>
+      <title>Nachrichten vom Samstag, 5. Dezember 2026</title>
+      <description>Schöppingen: Tempo 70 auf der Umgehungsstraße geprüft, Heek: Ärger um Straßenausbau, NRW: Pflegereform, Deutschland: Ralph Siegel gestorben</description>
+      <enclosure url="https://thluebit-dev.github.io/nachrichten-podcast/folgen/2026-12-05.mp3" length="4212576" type="audio/mpeg"/>
+      <guid isPermaLink="false">nachrichten-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 05:17:30 GMT</pubDate>
+      <itunes:duration>11:42</itunes:duration>
+    </item>
+    <item>
+      <title>Nachrichten vom Freitag, 4. Dezember 2026</title>
+      <description>Schöppingen: Rettungswache in Betrieb und Unfall auf der K32, Heek: 100 Jahre Feuerwehr-Nikolaus, NRW: Ford-Sondersitzung und Stromautobahn, Sachsen-Anhalt vor der Wahl</description>
+      <enclosure url="https://thluebit-dev.github.io/nachrichten-podcast/folgen/2026-12-04.mp3" length="4157424" type="audio/mpeg"/>
+      <guid isPermaLink="false">nachrichten-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 05:17:44 GMT</pubDate>
+      <itunes:duration>11:33</itunes:duration>
+    </item>
+    <item>
+      <title>Nachrichten vom Donnerstag, 3. Dezember 2026</title>
+      <description>Schöppingen: Rettungswache eingeweiht, Weihnachtsmarkt wächst, Heek: Beeke beim SV, NRW: RWE-Kraftwerk, Deutschland: Spritpreisdeckel, Ukraine: Angriffe auf Kiew</description>
+      <enclosure url="https://thluebit-dev.github.io/nachrichten-podcast/folgen/2026-12-03.mp3" length="4330512" type="audio/mpeg"/>
+      <guid isPermaLink="false">nachrichten-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 05:18:03 GMT</pubDate>
+      <itunes:duration>12:02</itunes:duration>
+    </item>
+    <item>
+      <title>Nachrichten vom Mittwoch, 2. Dezember 2026</title>
+      <description>Schöppingen: Unfall auf glatter K32, Weihnachtsmarkt größer, Heek: neuer Trainer, NRW: Aus für Fordwerk Köln, Deutschland: Rentenkompromiss, Buffett gestorben</description>
+      <enclosure url="https://thluebit-dev.github.io/nachrichten-podcast/folgen/2026-12-02.mp3" length="4195584" type="audio/mpeg"/>
+      <guid isPermaLink="false">nachrichten-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 05:18:21 GMT</pubDate>
+      <itunes:duration>11:39</itunes:duration>
+    </item>
+    <item>
+      <title>Nachrichten vom Dienstag, 1. Dezember 2026</title>
+      <description>Schöppingen: Rettungswache startet, Heek: Batteriespeicher geplant, Deutschland: Rentenstreit, Estland schließt Grenze</description>
+      <enclosure url="https://thluebit-dev.github.io/nachrichten-podcast/folgen/2026-12-01.mp3" length="4159872" type="audio/mpeg"/>
+      <guid isPermaLink="false">nachrichten-2026-12-01</guid>
+      <pubDate>Tue, 01 Dec 2026 05:18:24 GMT</pubDate>
+      <itunes:duration>11:33</itunes:duration>
+    </item>
+    <item>
+      <title>Nachrichten vom Montag, 30. November 2026</title>
+      <description>Schöppingen: Rettungswache startet am 1. Dezember, ASC baut Tabellenführung aus, Deutschland: FDP kippt Brandmauer-Beschluss, Spanien: rechtes Lager gewinnt Wahl</description>
+      <enclosure url="https://thluebit-dev.github.io/nachrichten-podcast/folgen/2026-11-30.mp3" length="4468032" type="audio/mpeg"/>
+      <guid isPermaLink="false">nachrichten-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 05:17:53 GMT</pubDate>
+      <itunes:duration>12:25</itunes:duration>
+    </item>
+    <item>
+      <title>Nachrichten vom Sonntag, 29. November 2026</title>
+      <description>Schöppingen: neue Rettungswache, Heek: mögliche Turmhügelburg, NRW: Glatteis zum ersten Advent, BSW-Streit um die AfD, Spanien-Wahl</description>
+      <enclosure url="https://thluebit-dev.github.io/nachrichten-podcast/folgen/2026-11-29.mp3" length="4309200" type="audio/mpeg"/>
+      <guid isPermaLink="false">nachrichten-2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 05:18:07 GMT</pubDate>
+      <itunes:duration>11:58</itunes:duration>
+    </item>
+  </channel>
+</rss>
