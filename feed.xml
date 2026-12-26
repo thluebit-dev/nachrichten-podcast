@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Guten Morgen, Münsterland</title>
+    <link>https://thluebit-dev.github.io/nachrichten-podcast/</link>
+    <atom:link href="https://thluebit-dev.github.io/nachrichten-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Täglich ca. 11 Minuten: Schöppingen, Nachbarorte, Kreis Borken, NRW, Deutschland, Europa, Welt und das Wetter</description>
+    <language>de-de</language>
+    <itunes:author>Privater Nachrichten-Podcast</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <itunes:category text="News"/>
+    <item>
+      <title>Nachrichten vom Samstag, 26. Dezember 2026</title>
+      <description>Schöppingen: Schützenvereine planen gemeinsame Feste, Ukraine: Angriffe auf Kiew nach Ende der Waffenruhe, Finnland: russischer Marschflugkörper abgeschossen, NRW: Explosion in Jülich</description>
+      <enclosure url="https://thluebit-dev.github.io/nachrichten-podcast/folgen/2026-12-26.mp3" length="4197600" type="audio/mpeg"/>
+      <guid isPermaLink="false">nachrichten-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 05:18:34 GMT</pubDate>
+      <itunes:duration>11:40</itunes:duration>
+    </item>
+    <item>
+      <title>Nachrichten vom Freitag, 25. Dezember 2026</title>
+      <description>Schöppingen: First Responder, Schulchor-Sänger, gesperrte D-Junioren; Heek: Steakhaus zieht nach Legden; NRW: Explosion in Jülich; Ukraine-Waffenruhe</description>
+      <enclosure url="https://thluebit-dev.github.io/nachrichten-podcast/folgen/2026-12-25.mp3" length="4190832" type="audio/mpeg"/>
+      <guid isPermaLink="false">nachrichten-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 05:17:36 GMT</pubDate>
+      <itunes:duration>11:38</itunes:duration>
+    </item>
+    <item>
+      <title>Nachrichten vom Donnerstag, 24. Dezember 2026</title>
+      <description>Schöppingen: Bäckerei-Öffnungszeiten, Grüne wollen grüne Mitte im Baugebiet, Heek: Wassergebühren, NRW: Vorwürfe im Wirtschaftsministerium, Ukraine: Weihnachtswaffenruhe</description>
+      <enclosure url="https://thluebit-dev.github.io/nachrichten-podcast/folgen/2026-12-24.mp3" length="4144608" type="audio/mpeg"/>
+      <guid isPermaLink="false">nachrichten-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 05:17:23 GMT</pubDate>
+      <itunes:duration>11:31</itunes:duration>
+    </item>
+    <item>
+      <title>Nachrichten vom Mittwoch, 23. Dezember 2026</title>
+      <description>Schöppingen: Sänger seit Jahrzehnten, Jugendfußball-Sperre, Heek: Bebauungsplan neu, NRW: Kommunen scheitern in Karlsruhe, Clint Eastwood gestorben</description>
+      <enclosure url="https://thluebit-dev.github.io/nachrichten-podcast/folgen/2026-12-23.mp3" length="3607200" type="audio/mpeg"/>
+      <guid isPermaLink="false">nachrichten-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 05:17:51 GMT</pubDate>
+      <itunes:duration>10:01</itunes:duration>
+    </item>
+    <item>
+      <title>Nachrichten vom Dienstag, 22. Dezember 2026</title>
+      <description>Schöppingen: Trainerwechsel beim ASC, Heek: höhere Grundsteuer, NRW: Untersuchungsausschuss mit Wüst, Deutschland: Merz lehnt AfD-Verbots-Arbeitsgruppe ab</description>
+      <enclosure url="https://thluebit-dev.github.io/nachrichten-podcast/folgen/2026-12-22.mp3" length="4487184" type="audio/mpeg"/>
+      <guid isPermaLink="false">nachrichten-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 05:17:48 GMT</pubDate>
+      <itunes:duration>12:28</itunes:duration>
+    </item>
+    <item>
+      <title>Nachrichten vom Montag, 21. Dezember 2026</title>
+      <description>Schöppingen: Urteil nach Mauereinsturz, Weihnachtsträume, Legden: Grundsteuer, Serbien-Explosion, AfD-Prüfverfahren</description>
+      <enclosure url="https://thluebit-dev.github.io/nachrichten-podcast/folgen/2026-12-21.mp3" length="4195296" type="audio/mpeg"/>
+      <guid isPermaLink="false">nachrichten-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 05:17:20 GMT</pubDate>
+      <itunes:duration>11:39</itunes:duration>
+    </item>
+    <item>
+      <title>Nachrichten vom Sonntag, 20. Dezember 2026</title>
+      <description>Schöppingen: Paketstation aufgebrochen, Schulbau-Vergabe, Heek: PinballKing, NRW: Sparkassen-Gutachten, Deutschland: AfD-Verbot und Breitscheidplatz-Gedenken, Europa: Serbien-Explosion</description>
+      <enclosure url="https://thluebit-dev.github.io/nachrichten-podcast/folgen/2026-12-20.mp3" length="4427712" type="audio/mpeg"/>
+      <guid isPermaLink="false">nachrichten-2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 05:17:47 GMT</pubDate>
+      <itunes:duration>12:18</itunes:duration>
+    </item>
+    <item>
+      <title>Nachrichten vom Samstag, 19. Dezember 2026</title>
+      <description>Schöppingen: Urteil zum Mauereinsturz, Kreis Borken: Windkraft-Förderung gerettet, Deutschland: Bundesrat und AfD-Prüfverfahren, Ilse Aigner als Bundespräsidentin vorgeschlagen</description>
+      <enclosure url="https://thluebit-dev.github.io/nachrichten-podcast/folgen/2026-12-19.mp3" length="4165488" type="audio/mpeg"/>
+      <guid isPermaLink="false">nachrichten-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 05:17:26 GMT</pubDate>
+      <itunes:duration>11:34</itunes:duration>
+    </item>
+    <item>
+      <title>Nachrichten vom Freitag, 18. Dezember 2026</title>
+      <description>Schöppingen: Haushaltsdefizit, Paketstation aufgebrochen, Trainerwechsel in Eggerode, Deutschland: Bundesrat und AfD-Prüfverfahren, Welt: Epstein-Veto überstimmt</description>
+      <enclosure url="https://thluebit-dev.github.io/nachrichten-podcast/folgen/2026-12-18.mp3" length="4249440" type="audio/mpeg"/>
+      <guid isPermaLink="false">nachrichten-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 05:17:42 GMT</pubDate>
+      <itunes:duration>11:48</itunes:duration>
+    </item>
+    <item>
+      <title>Nachrichten vom Donnerstag, 17. Dezember 2026</title>
+      <description>Schöppingen: erste Steuererhöhung seit 14 Jahren, Investitionen 2027, Heek: neuer Finanzchef bei 2G Energy, SPD: Schwesig und Heil als Doppelspitze, Sachsen-Anhalt: AfD-Antrag zu Medienverträgen</description>
+      <enclosure url="https://thluebit-dev.github.io/nachrichten-podcast/folgen/2026-12-17.mp3" length="4399920" type="audio/mpeg"/>
+      <guid isPermaLink="false">nachrichten-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 05:17:43 GMT</pubDate>
+      <itunes:duration>12:13</itunes:duration>
+    </item>
+    <item>
+      <title>Nachrichten vom Mittwoch, 16. Dezember 2026</title>
+      <description>Schöppingen: Urteil gegen falsche Polizisten, Trainerwechsel in Eggerode, NRW: Landtag streitet um Haushalt 2027, Selenskyj-Rücktrittsangebot, G20-Gipfel</description>
+      <enclosure url="https://thluebit-dev.github.io/nachrichten-podcast/folgen/2026-12-16.mp3" length="4294800" type="audio/mpeg"/>
+      <guid isPermaLink="false">nachrichten-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 05:17:21 GMT</pubDate>
+      <itunes:duration>11:56</itunes:duration>
+    </item>
+    <item>
+      <title>Nachrichten vom Dienstag, 15. Dezember 2026</title>
+      <description>Schöppingen: Haushalt 2027 mit Grundstückskäufen, Mobilitätsnetzwerk, NRW: neue Euro-Scheine, Deutschland: Mietrecht, SPD-Vorsitz, AfD in Sachsen-Anhalt</description>
+      <enclosure url="https://thluebit-dev.github.io/nachrichten-podcast/folgen/2026-12-15.mp3" length="4324608" type="audio/mpeg"/>
+      <guid isPermaLink="false">nachrichten-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 05:17:27 GMT</pubDate>
+      <itunes:duration>12:01</itunes:duration>
+    </item>
+    <item>
+      <title>Nachrichten vom Montag, 14. Dezember 2026</title>
+      <description>Schöppingen: ASC siegt 3:1 in Heek, Weihnachtsmarkt und Fahrradstraße, NRW: Bonner Demo, Deutschland: SPD-Vorsitz, Welt: G20 in Miami</description>
+      <enclosure url="https://thluebit-dev.github.io/nachrichten-podcast/folgen/2026-12-14.mp3" length="4590000" type="audio/mpeg"/>
+      <guid isPermaLink="false">nachrichten-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 05:18:10 GMT</pubDate>
+      <itunes:duration>12:45</itunes:duration>
+    </item>
+    <item>
+      <title>Nachrichten vom Sonntag, 13. Dezember 2026</title>
+      <description>Schöppingen: Fahrradstraße wird geprüft, Heek: Offene Weihnacht, NRW: Anti-AfD-Proteste, Deutschland: SPD-Spitzensuche</description>
+      <enclosure url="https://thluebit-dev.github.io/nachrichten-podcast/folgen/2026-12-13.mp3" length="4460832" type="audio/mpeg"/>
+      <guid isPermaLink="false">nachrichten-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 05:17:40 GMT</pubDate>
+      <itunes:duration>12:23</itunes:duration>
+    </item>
+  </channel>
+</rss>
